@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Oghogho Omoruyi – Brand Identity & Social Media Designer</title>
+<meta name="claude:search" content="Personal portfolio website of Oghogho Omoruyi, a brand identity and social media designer in Nigeria. One page with about, services, work experience, design certifications and contact links. Bold, playful look in bright blue, pink, yellow and mint with draggable shapes in the hero.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap">
+<style>
+/* ===== EDIT COLORS HERE ===== */
+:root{
+  --blue:#2b3fff; --pink:#ff4f9a; --sun:#ffd93d; --mint:#7cf5c4; --ink:#1a1033; --paper:#fffdf7;
+  --bg:var(--paper); --fg:var(--ink);
+  font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#150d2a;--fg:#fffdf7}}
+:root[data-theme="dark"]{--bg:#150d2a;--fg:#fffdf7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-size:1.125rem;line-height:1.55}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.1rem;justify-content:flex-end;padding:1rem 1.5rem;background:var(--sun);color:var(--ink);font-weight:700}
+nav a{text-decoration:none;padding:.2rem .6rem;border-radius:99px}
+nav a:hover{background:var(--ink);color:var(--sun)}
+.hero{position:relative;overflow:hidden;background:var(--blue);color:#fff;padding:5rem 1.5rem 6rem;min-height:80vh;display:flex;flex-direction:column;justify-content:center}
+.hero h1{margin:0;font-size:clamp(3.4rem,14vw,10.5rem);line-height:.88;font-weight:800;letter-spacing:-.04em;max-width:9ch}
+.hero p{font-size:clamp(1.15rem,2.5vw,1.6rem);max-width:32ch;margin:1.5rem 0 0}
+.stk{position:absolute;touch-action:none;cursor:grab;user-select:none;z-index:2}
+.stk:active{cursor:grabbing}
+.s1{right:8%;top:12%;width:9rem;height:9rem;background:var(--pink);border-radius:50%}
+.s2{right:22%;bottom:10%;width:8rem;height:8rem;background:var(--sun);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.s3{right:6%;bottom:22%;width:7rem;height:7rem;background:var(--mint);border-radius:1.5rem;rotate:14deg}
+.hint{font-size:.95rem;opacity:.8;margin-top:2rem}
+section{padding:5rem 1.5rem;max-width:68rem;margin:0 auto}
+h2{font-size:clamp(2.4rem,7vw,4.5rem);line-height:1;margin:0 0 2rem;font-weight:800;letter-spacing:-.03em}
+.about{display:grid;gap:2.5rem}
+@media (min-width:760px){.about{grid-template-columns:1.3fr 1fr;align-items:start}}
+.about p{max-width:60ch;margin:0 0 1rem}
+.facts{background:var(--pink);color:var(--ink);padding:1.5rem 1.75rem;border-radius:2rem 2rem 2rem .5rem;rotate:2deg;font-weight:700;margin:0;list-style:none}
+.facts li{padding:.35rem 0}
+.work{display:grid;gap:1.5rem}
+@media (min-width:760px){.work{grid-template-columns:repeat(3,1fr)}}
+.card{display:block;text-decoration:none;color:var(--ink);padding:1.75rem;min-height:13rem;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover,.card:focus-visible{transform:translate(4px,4px);box-shadow:4px 4px 0 var(--ink)}
+.card h3{margin:0 0 .5rem;font-size:1.7rem;line-height:1.05}
+.card p{margin:0;font-size:1rem}
+.c1{background:var(--mint);border-radius:2.5rem 2.5rem .5rem 2.5rem}
+.c2{background:var(--sun);border-radius:.5rem 2.5rem 2.5rem 2.5rem}
+.c3{background:var(--pink);border-radius:2.5rem}
+.more{margin-top:2rem}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:99px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:var(--pink);color:var(--ink)}
+.jobs{list-style:none;margin:0;padding:0;border-left:4px solid var(--blue);display:grid;gap:2rem}
+.jobs li{padding-left:1.5rem;position:relative}
+.jobs li::before{content:"";position:absolute;left:-12px;top:.55rem;width:20px;height:20px;border-radius:50%;background:var(--pink);border:3px solid var(--bg)}
+.jobs li.now::before{background:var(--mint);outline:3px solid var(--blue)}
+.jobs h3{margin:0;font-size:1.4rem;line-height:1.2}
+.jobs .meta{margin:.15rem 0 0;opacity:.75;font-size:1rem}
+.tags{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;margin:0;padding:0}
+.tags li{background:var(--sun);color:var(--ink);font-weight:700;padding:.45rem 1rem;border-radius:99px}
+.tags li:nth-child(2n){background:var(--mint)}
+.tags li:nth-child(3n){background:var(--pink)}
+.certs{display:grid;gap:1rem;margin:0;padding:0;list-style:none}
+@media (min-width:760px){.certs{grid-template-columns:1fr 1fr}}
+.certs li{border:3px solid var(--fg);border-radius:1.25rem;padding:1rem 1.25rem}
+.certs b{display:block;line-height:1.2}
+.certs span{font-size:.95rem;opacity:.75}
+.contact{background:var(--ink);color:var(--paper);max-width:none;text-align:center}
+.contact .mail{display:inline-block;font-size:clamp(1.3rem,5vw,3rem);font-weight:800;color:var(--sun);word-break:break-all}
+.links{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin-top:2rem}
+.links a{padding:.6rem 1.2rem;border-radius:99px;background:var(--mint);color:var(--ink);font-weight:700;text-decoration:none}
+.links a:hover{background:var(--pink)}
+footer{padding:1.5rem;text-align:center;font-size:.95rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#learning">Learning</a><a href="#contact">Contact</a></nav>
+
+<header class="hero">
+  <div class="stk s1" aria-hidden="true"></div>
+  <div class="stk s2" aria-hidden="true"></div>
+  <div class="stk s3" aria-hidden="true"></div>
+  <!-- EDIT HERO TEXT HERE -->
+  <h1>Hi, I’m Oghogho.</h1>
+  <p>I design brand identities and social media content that people remember.</p>
+  <div class="hint">Psst: drag the shapes around.</div>
+</header>
+
+<section id="about">
+  <h2>About me</h2>
+  <div class="about">
+    <div>
+      <!-- EDIT ABOUT TEXT HERE -->
+      <p>I’m Oghogho Omoruyi, a creative brand designer who builds visual identities and turns them into content people remember. I work with brands, organisations and communities to define how they look, sound and show up, then carry that identity consistently across every platform.</p>
+      <p>My work spans brand identity, graphic design and social media: developing a visual language and content direction, then designing the graphics and managing the pages that bring it to life. Every choice, from colour to caption, is rooted in a brand’s story, audience and goals.</p>
+      <p>Outside design, I’m drawn to fashion, culture and research. I also write <a href="https://ohgeesnewsletter.substack.com/" target="_blank" rel="noopener">Ohgee’s Substack</a>, where I explore life, culture, growth and stories from the outskirts of my city and country.</p>
+    </div>
+    <ul class="facts">
+      <li>Based in Nigeria</li>
+      <li>Brand identity + social media designer</li>
+      <li>Currently Icomms Graphic Designer, AIESEC in Ghana</li>
+      <li>Writer behind Ohgee’s Substack</li>
+    </ul>
+  </div>
+</section>
+
+<section id="work">
+  <h2>What I do</h2>
+  <div class="work">
+    <!-- EDIT SERVICES HERE. Later, swap each href for a real Behance project link -->
+    <a class="card c1" href="https://www.behance.net/omoruyioghogho" target="_blank" rel="noopener"><h3>Brand identity</h3><p>Logos, colour, type and the visual language that makes a brand recognisable.</p></a>
+    <a class="card c2" href="https://www.behance.net/omoruyioghogho" target="_blank" rel="noopener"><h3>Social media design</h3><p>Content direction, graphics and page management that stay consistent on every platform.</p></a>
+    <a class="card c3" href="https://www.behance.net/omoruyioghogho" target="_blank" rel="noopener"><h3>Graphic design</h3><p>Posters, campaigns and visual communication rooted in a brand’s story.</p></a>
+  </div>
+  <p class="more"><a class="btn" href="https://www.behance.net/omoruyioghogho" target="_blank" rel="noopener">See my full portfolio on Behance</a></p>
+  <ul class="tags" style="margin-top:2rem" aria-label="Top skills">
+    <li>Visual communication</li><li>Brand identity</li><li>Social media marketing</li><li>Social media graphic design</li><li>Brand storytelling</li><li>Figma</li><li>Adobe Illustrator</li><li>Adobe Photoshop</li>
+  </ul>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <ul class="jobs">
+    <!-- EDIT EXPERIENCE HERE -->
+    <li class="now"><h3>Icomms Graphic Designer</h3><p class="meta">AIESEC in Ghana · Contract, remote · Sep 2026 to present</p></li>
+    <li><h3>Brand Identity Designer</h3><p class="meta">Prog · Freelance</p></li>
+    <li><h3>Social Media Designer</h3><p class="meta">Modelling brand, United Kingdom · Freelance</p></li>
+    <li><h3>Graphic Designer</h3><p class="meta">She Code Africa · Seasonal · Nov 2025 to Sep 2026</p></li>
+  </ul>
+</section>
+
+<section id="learning">
+  <h2>Always learning</h2>
+  <ul class="certs">
+    <!-- EDIT CERTIFICATIONS HERE -->
+    <li><b>Communication Strategy for Social Media</b><span>Domestika · Oct 2026</span></li>
+    <li><b>Brand Strategy Specialization: Crafting User Experience</b><span>Domestika · Sep 2026</span></li>
+    <li><b>Specialization in Graphics Design and Visual Communication</b><span>Domestika · Sep 2026</span></li>
+    <li><b>Typography and Branding</b><span>Domestika · Sep 2026</span></li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let’s work together</h2>
+  <!-- EDIT EMAIL AND SOCIAL LINKS HERE -->
+  <a class="mail" href="mailto:hey.oghogho@gmail.com">hey.oghogho@gmail.com</a>
+  <div class="links">
+    <a href="https://www.behance.net/omoruyioghogho" target="_blank" rel="noopener">Behance</a>
+    <a href="https://www.instagram.com/ohgeexdesign" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.linkedin.com/in/oghogho-omoruyi-a672103a5/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://ohgeesnewsletter.substack.com/" target="_blank" rel="noopener">Substack</a>
+  </div>
+</section>
+
+<footer>© 2026 Oghogho Omoruyi</footer>
+
+<script>
+document.querySelectorAll('.stk').forEach(function(el){
+  var sx,sy,ox=0,oy=0,drag=false;
+  el.addEventListener('pointerdown',function(e){drag=true;sx=e.clientX;sy=e.clientY;el.setPointerCapture(e.pointerId)});
+  el.addEventListener('pointermove',function(e){
+    if(!drag)return;
+    el.style.translate=(ox+e.clientX-sx)+'px '+(oy+e.clientY-sy)+'px';
+  });
+  el.addEventListener('pointerup',function(e){
+    if(!drag)return;drag=false;ox+=e.clientX-sx;oy+=e.clientY-sy;
+  });
+});
+</script>
+</body>
+</html>
